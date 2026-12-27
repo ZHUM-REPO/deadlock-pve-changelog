@@ -2,13 +2,13 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
-## 0.3.8 to 0.3.9.1 (27 December 2026)
+## 0.3.8 to 0.3.9.2 (27 December 2026)
 
 - **There is no soul limit any more.** (0.3.8)
 - **You earn 1.5 times the souls** from everything. With 4 players that is about 52,000 each at 25:00. (0.3.8.1)
-- **Troopers and Giants do half their damage**, to you and to buildings. (0.3.8.1)
+- **Troopers and Giants do their full damage again.** From 0.3.8.1 to 0.3.9.1 they did half of it. (0.3.9.2)
 - **Your Guardian and your Walker have double health:** 11,000 and 12,000. (0.3.9.1)
-- **The Tank, the Guardian that walks in at 10:00, is weaker.** It has 30,000 health instead of 60,000 and does half its damage. (0.3.8.1) It also attacks half as often. (0.3.9.1)
+- **The Tank, the Guardian that walks in at 10:00, is weaker.** It has 30,000 health instead of 60,000 and does half its damage. (0.3.8.1) It also attacks half as often. (0.3.9.1) And it shoots only one player, the same one until that player dies or gets away. Before, it shot everybody it could see. (0.3.9.2)
 - **No more "Too Far"** when you shoot the Tank or the Walker boss. Your shots count from everywhere, and you see their damage. "Too Low" is gone as well. (0.3.9.1)
 - **The server installs every new version by itself**, small ones too. (0.3.9)
 
