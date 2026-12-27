@@ -173,6 +173,10 @@ The new numbers also count for bosses and camps. The ability texts in the game s
 
 **The server updates itself.** Versions like 0.3 install themselves when nobody is playing, or after the match. If a new version doesn't run within 30 seconds, the old one comes back. (0.2.18)
 
+**The host can change the numbers** while the server runs, for example a boss's health or how fast the waves grow. (0.2.13)
+
+**A practice range.** While no match runs, the host can open it for one hero. You are that hero with every ability upgraded and ready, and three troopers, a Giant and a Sentry Buster stand in front of you. (0.2.14)
+
 ### Fixed
 
 - The Walker boss stood still at its start while players were near it. (0.2.15)
