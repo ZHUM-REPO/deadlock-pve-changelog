@@ -2,6 +2,16 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.3.2 to 0.3.7 (27 December 2026)
+
+- **Counterspell's parry lasts 1.6 seconds** instead of 0.8. (0.3.2)
+- **Glass Cannon works like Trophy Collector.** Each trooper or Giant you kill is a tenth of a stack, up to 8 stacks. You only lose them when you die, and then all of them. (0.3.3)
+- **Cultist Sacrifice only works on Giants**, however much health they have. On anything else nothing happens, and the item is ready again. (0.3.4)
+- **Headshot Booster and Headhunter work on minions.** (0.3.5)
+- **A second version with friendly waves.** Four friendly troopers come every 30 seconds, and every 25 seconds from 20:00. The host switches it on with `dw_mvm_friends on`. (0.3.6)
+- **The zipline reaches the last building that stands:** the Guardian, then the Walker, then only the base. (0.3.7)
+- Fixed: when the server updated itself right after a match, it sent everybody back to their hideout. (0.3.7)
+
 ## 0.3.1 (27 December 2026)
 
 - **The changelog is on the server's page**, below the line for joining. One link shows both.
