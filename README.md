@@ -18,38 +18,166 @@ A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmoth
 
 ## 0.3 (27 December 2026)
 
-Everything from 0.2.1 to 0.2.19 in one version. The number at the end of a line says which version brought it.
+Everything from 0.2.1 to 0.2.19 in one version. The number at the end says which version brought a change.
 
 ### Enemies
 
-- **Tougher bosses.** The Tank has 60,000 health (it was 11,000) and the Walker boss 150,000 (it was 12,000). They no longer get weaker the longer a match runs. Your hits count from far away now too. (0.2.4)
-- **Bosses can't be stunned**, knocked down, put to sleep or slowed. (0.2.5)
-- **Attack bosses together.** A boss no longer gets extra protection when three or more players are near it. (0.2.12)
-- **The Hidden King buys items against you** at 10:00, 15:00, 20:00 and 25:00. He looks at your last five minutes: against spirit damage his units take 40% less of it, against bullets 50% less, and against healing their hits cut yours by 60%. From 20:00 he adds stronger items. The chat says what he bought. (0.2.6)
-- **Armoured enemies.** From 15:00 your fire rate drops when you shoot a trooper, a Giant or a Sentry Buster. From 20:00 they deflect 50% of your bullets, from 25:00 70%. (0.2.2, 0.2.13)
-- **Giants every 2 minutes**, the first at 2:00. Each group has double the health of the last one, from 1,800 up to 57,600 for each Giant, but never more than your team can destroy in a minute. (0.2.8)
-- **Waves grow every minute:** 4 troopers at the start, 14 at 10:00, 24 at 20:00 and 33 at 29:00. (0.2.9)
+**Tougher bosses** (0.2.4)
 
-### Heroes and items
+- The Tank has 60,000 health. It was 11,000.
+- The Walker boss has 150,000 health. It was 12,000.
+- They no longer get weaker the longer a match runs. Before, your hits did up to 50% more to the Tank and up to 65% more to the Walker boss.
+- Your hits count from any distance. Before, the Tank ignored hits from more than 24 m away or from lower ground, and the Walker boss hits from more than 22 m away.
 
-- **Every ability works on minions.** Troopers, Giants and Sentry Busters are targets for all 176 abilities. Paradox changes places with them, Holliday's lasso drags them along, and Sinclair turns them into rabbits. (0.2.14)
-- **Minions count as heroes** for the 14 abilities that had a smaller number for non-heroes. Lash's Flog heals 40% instead of 16%, and Abrams's Siphon Life 70% instead of 35%. (0.2.15)
-- **No more REQUIRES TARGET HERO** when you aim at a minion. Each player needs `pak02_dir.vpk` for that: close Deadlock and put it into `Steam\steamapps\common\Deadlock\game\citadel\deadworks_mods`. You can play without it, but the text stays. (0.2.17)
-- **All 12 item slots are open** from the start. (0.2.10)
-- **One enhanced item at each choice.** It used to be three. (0.2.3)
-- **Souls have a limit** for each player: 12,000 at 10:00, 24,000 at 20:00 and 35,000 at 25:00, spent souls included. (0.2.11)
-- **Fewer permanent buffs.** Everybody gets one when a whole group of Giants is dead. It used to be four for each Giant. Golden Goose Egg can't be bought any more. (0.2.7)
+**Bosses can't be stunned**, knocked down, put to sleep or slowed. (0.2.5)
+
+**Attack bosses together.** A boss no longer gets extra protection when three or more players are near it. (0.2.12)
+
+**The Hidden King buys items against you** (0.2.6)
+
+He shops at 10:00, 15:00, 20:00 and 25:00 and looks at your team's last five minutes. His troopers, Giants and Sentry Busters wear the items for the rest of the match. The chat says what he bought.
+
+| Against | From 10:00 | From 20:00 |
+|---|---|---|
+| Spirit damage | **Spirit Resilience:** 40% less spirit damage, 1% more every minute, and another 15% below half health | **Spellbreaker:** a hit of 175 or more does 65% less, 1% more every minute, once every 3 seconds for each enemy |
+| Bullets | **Bullet Resilience:** 50% less bullet damage, and another 25% below half health | |
+| Healing | **Healbane:** each hit cuts your healing by 60% for 8 seconds, up to 3 times (94%) | **Inhibitor:** their shots cut your damage by 50% for 5 seconds |
+| Everybody | | **Metal Skin:** a trooper or Giant that lost half its health to bullets alone is immune to bullets for 5 seconds |
+
+- He buys against spirit damage or bullets when they are 40% of your damage or more. So he can buy against both.
+- He buys against healing when you healed back at least half of the health you lost.
+
+**Armoured enemies** (0.2.2, 0.2.13)
+
+- From 15:00, shooting a trooper, a Giant or a Sentry Buster slows your gun for 4 seconds, like Juggernaut. You fire about a third fewer shots.
+- From 20:00 they deflect 50% of your bullets, like Plated Armor. From 25:00 it is 70%.
+- Spirit damage and melee hits are not affected. The Tank and the Walker boss have no armour.
+
+**Giants every 2 minutes** (0.2.8)
+
+- The first one comes at 2:00. It used to be every 3 minutes, from 3:00 on.
+- Each time one more comes, up to one for each player.
+- Each group has double the health of the last one: 1,800 at 2:00, 3,600 at 4:00, 7,200 at 6:00, 14,400 at 8:00, 28,800 at 10:00 and 57,600 from 12:00 on.
+- A whole group never has more health than your team can take off in one minute.
+
+**Waves grow every minute** (0.2.9)
+
+- A wave has 4 troopers at the start and one more every minute: 14 at 10:00, 24 at 20:00 and 33 at 29:00.
+- It still comes every 5 seconds, and a double one every 2 minutes.
+- At most 150 enemy troopers are alive at once. It was 100.
+
+### Abilities
+
+**Every ability works on minions** (0.2.14)
+
+Minions are troopers, Giants and Sentry Busters. In the normal game, 32 of the 176 abilities don't accept all of them. Now they do. The other 144 already worked, or they aren't aimed at an enemy.
+
+These 25 didn't accept minions as a target:
+
+| Hero | Ability | What it does to a minion now |
+|---|---|---|
+| Billy | Rising Ram | You ram the minion and throw it into the air |
+| Billy | Chain Gang | Chains every minion near you and pulls them to you |
+| Calico | Leaping Slash | Slashes every minion around you |
+| Deadman Danny | Close The Deal | You grab the minion, fly up and crash down with it |
+| Drifter | Bloodscent | Marks minions the way it marks isolated heroes |
+| Drifter | Eternal Night | Covers minions in darkness |
+| Grey Talon | Spirit Snare | The trap catches minions and stuns them |
+| Holliday | Spirit Lasso | Drags the minion behind you, a Giant too |
+| Kelvin | Frozen Shelter | Slows the minions inside the dome |
+| Lady Geist | Soul Exchange | Swaps your health with the minion's |
+| Lash | Death Slam | Lifts minions and slams them into the ground |
+| Mo & Krill | Combo | Holds the minion in place and damages it |
+| Paradox | Paradoxical Swap | You and the minion change places |
+| Seven | Static Charge | Sticks to the minion, then stuns and damages the enemies around it |
+| Silver | Boot Kick | Kicks the minion and marks it |
+| Silver | Entangling Bola | Damages the minion and slows it |
+| Sinclair | Vexing Bolt | Damages the minion |
+| Sinclair | Rabbit Hex | Turns minions into rabbits: they do no damage and take more |
+| Sinclair | Audience Participation | A minion has no ultimate to copy, so you get a random teammate's for one use within 9 seconds. Alone you get Infernus's |
+| The Doorman | Luggage Cart | Takes minions along and stuns them at a wall |
+| The Doorman | Hotel Guest | Sends the minion away and brings it back with the damage |
+| Venator | Hex-Lined Snap Trap | The trap springs on minions, damages them and holds them |
+| Violet | Still Life | Damages the minion while you look at it, then stuns it |
+| Warden | Binding Word | Damages and holds the minion if it doesn't get away in time |
+| Wraith | Telekinesis | Lifts the minion and slams it down |
+
+These 5 worked on troopers and Giants, and now also on Sentry Busters:
+
+- Bebop: Grapple Arm
+- Celeste: Dazzling Trick
+- Deadman Danny: Strix Salvo
+- Paradox: Time Wall
+- Shiv: Killing Blow
+
+These 2 worked on Sentry Busters, and now also on troopers and Giants:
+
+- Baba: Feed The Birds
+- Vyper: Lethal Venom
+
+The Tank and the Walker boss keep the game's own rules: no ability moves or stuns them.
+
+**Minions count as heroes** (0.2.15)
+
+14 abilities had a smaller number for everything that isn't a hero. They use the hero's number now.
+
+| Hero | Ability | What it is | Before | Now |
+|---|---|---|---|---|
+| Abrams | Siphon Life | Healing from its damage | 35% | 70% |
+| Abrams | Infernal Resilience | Healing after damage from minions | 40% | 100% |
+| Baba | Granny Long Legs, last upgrade | Healing from melee hits | 60% | 100% |
+| Bebop | Hyper Beam, last upgrade | Healing from its damage | 20% | 65% |
+| Billy | Blasted | Charge from hitting minions | 25% | 100% |
+| Holliday | Crackshot, last upgrade | Shorter cooldown for each headshot | 3 s | 6 s |
+| Lash | Flog | Healing from its damage | 16% | 40% |
+| Lash | Flog, last upgrade | Healing from its damage | 22% | 55% |
+| McGinnis | Mini Turret | Damage | 65% | 100% |
+| Mo & Krill | Scorn | Healing from its damage | 35% | 130% |
+| Nurse Harrow | Healing Needles | Charge from damage | 35% | 100% |
+| Shiv | Slice and Dice, last upgrade | Shorter cooldown for each hit | 1 s | 2 s |
+| Shiv | Killing Blow | Rage from damage | 0% | 100% |
+| Warden | Last Stand | Healing from its damage | 15% | 70% |
+| Warden | Last Stand, second upgrade | Healing from its damage | 15% | 90% |
+| Wraith | Card Trick | Charge from hitting minions | 35% | 100% |
+| Wraith | Card Trick, heart card | Healing from hitting minions | 50% | 100% |
+
+The new numbers also count for bosses and camps. The ability texts in the game still show the old ones.
+
+**No more REQUIRES TARGET HERO** when you aim at a minion. Each player needs `pak02_dir.vpk` for that: close Deadlock and put it into `Steam\steamapps\common\Deadlock\game\citadel\deadworks_mods`. You can play without it, but the text stays. (0.2.17)
+
+### Items and souls
+
+**One enhanced item at each choice**, at 0:10, 10:00 and 20:00. It used to be three. (0.2.3)
+
+**All 12 item slots are open** from the start. (0.2.10)
+
+**Souls have a limit** for each player, spent souls included (0.2.11)
+
+- 12,000 at 10:00, 24,000 at 20:00, 35,000 at 25:00 and 46,000 at 30:00. In between it grows evenly.
+- At the limit you get no more souls until it has grown.
+- With 4 players a whole wave pays each of you about 82 souls, and 150 from 20:00 on, however many troopers are in it. A Giant pays as much as a wave.
+
+**Fewer permanent buffs** (0.2.7)
+
+- Everybody gets one when a whole group of Giants is dead. It used to be four for each Giant.
+- The Tank and the Walker boss still give 16.
+- Golden Goose Egg is greyed out in the shop and can't be chosen as an enhanced item.
 
 ### Match and server
 
-- **The pause stops everything:** the clock, the waves, the bosses and all damage. (0.2.1)
-- **One link to the server.** The host gives you a link that always shows the server's current address. The host's home IP stays hidden. (0.2.16, 0.2.19)
-- **The server updates itself.** Versions like 0.3 install themselves when nobody is playing, or after the match. (0.2.18)
+**The pause stops everything:** the clock, the waves, the bosses, every unit and all damage. That goes for the item choice, the Broker and a pause by a player. Before, the fight went on behind it. Respawn timers and health regeneration still run. (0.2.1)
+
+**The host's home IP stays hidden.** Everybody plays through Valve's relays. (0.2.16)
+
+**One link to the server.** The server gets a new address at every start. The host gives you a link that always shows the current one. (0.2.16, 0.2.19)
+
+**The server updates itself.** Versions like 0.3 install themselves when nobody is playing, or after the match. If a new version doesn't run within 30 seconds, the old one comes back. (0.2.18)
 
 ### Fixed
 
 - The Walker boss stood still at its start while players were near it. (0.2.15)
-- The Tank slid along at half its speed after the item choice at 10:00, and it walked on for up to 20 m in a pause. (0.2.15)
+- The Tank slid along at half its speed after the item choice at 10:00. (0.2.15)
+- The Tank walked on for up to 20 m in a pause. (0.2.15)
 
 ## 0.2 (26 December 2026)
 
