@@ -2,6 +2,89 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.4 (28 December 2026)
+
+Everything from 0.3.9.4 to 0.3.9.9 in one version. The number at the end says which version brought a change.
+
+**Every item works on minions.** 49 items did nothing to them, or less than to a hero. Now each one does to every enemy what it does to a hero: troopers, Giants, Sentry Busters, bosses and neutrals. Some got new numbers too. (0.3.9.4)
+
+**Read what an item does before you buy it.** The shop still shows the game's old text. A window beside it shows what each changed item does on this server. Right-click an item in the shop, and its text goes to the top. If you joined without the Deadworks launcher, the text comes in the chat. (0.3.9.4)
+
+### Weapon items (0.3.9.4)
+
+| Item | What it does here |
+|---|---|
+| Restorative Shot | Heals 100 on any enemy. It was 50 on a hero and 20 on a minion. |
+| Active Reload | Its lifesteal works in full on every enemy. |
+| Slowing Bullets | Slows every enemy. New: +15% weapon damage and +5% melee resist. |
+| Spirit Shredder | Works in full on every enemy. |
+| Split Shot | Every attack that hits more than one enemy gives a stack. New drawback: -10% fire rate and -8% bullet resist. |
+| Stalker | Works on every enemy. |
+| Alchemical Fire | Full damage on every enemy, for 6 s instead of 5. |
+| Ballistic Enchantment | +20% weapon damage for each enemy, like on heroes. It was 5%. Up to 8 enemies. |
+| Burst Fire | Any enemy sets it off. |
+| Escalating Resilience | Every shot that hits any enemy gives a stack. |
+| Hunter's Aura | Works on every enemy. It is no longer doubled when you are alone. It is doubled while a teammate is within 15 m. |
+| Point Blank | Works on every enemy. |
+| Spirit Rend | Works in full on every enemy. |
+| Toxic Bullets | Full bleed on every enemy, a fifth of it on bosses. |
+| Weighted Shots | Slows every enemy. It no longer makes you slower or your stamina come back later. |
+| Frenzy | +10% bullet lifesteal in full on every enemy. |
+| Silencer | Silences every enemy. A silenced trooper stops shooting and comes to punch you. |
+| Spellslinger | Every ability or item you use in a fight gives +4% fire rate and 6% faster reload for 5 s, up to 4 times. |
+| Spiritual Overflow | Works on every enemy. It takes twice as many hits to start. |
+
+### Vitality items (0.3.9.4)
+
+| Item | What it does here |
+|---|---|
+| Melee Lifesteal | Heals 100 on any enemy. New: +5% melee resist. |
+| Rebuttal | You can parry the punch of any enemy. New drawback: -10% bullet resist. |
+| Bullet Lifesteal | In full on every enemy. |
+| Healbane | Works on every enemy, and cuts what healer troopers heal. |
+| Restorative Locket | Every minion that dies near you is half a stack. |
+| Spirit Lifesteal | In full on every enemy. |
+| Spirit Shielding | Back in the shop. Damage from every enemy counts. Its cooldown is 67.5 s instead of 45. |
+| Weapon Shielding | Back in the shop. Damage from every enemy counts. Its cooldown is 52.5 s instead of 35. |
+| Fury Trance | For 8 s instead of 6.5, with 20% bullet resist on top. |
+| Lifestrike | Full healing and slow on every enemy. New: +15% melee resist. |
+| Infuser | +60% spirit lifesteal instead of 75%, for 5 s instead of 7, every 45 s instead of 30. In full on every enemy. |
+| Leech | Both lifesteals in full on every enemy. |
+| Phantom Strike | Works on every enemy. |
+| Siphon Bullets | Works on every enemy. From a boss you take 0.5% of its health with a hit instead of 2.5%. |
+| Vampiric Burst | For 6 s instead of 5, every 20 s instead of 30. In full on every enemy. |
+
+### Spirit items (0.3.9.4)
+
+| Item | What it does here |
+|---|---|
+| Mystic Regeneration | Every enemy you hit gives you 4 health a second for 7 s. New drawback: -8% spirit resist. |
+| Rusted Barrel | Works on every enemy, and on everyone within 1 m of it. |
+| Spirit Strike | Works on every enemy. New drawback: -10% melee resist. |
+| Slowing Hex | Works on every enemy, and on everyone within 1 m of it. |
+| Spirit Sap | Works on every enemy, and on everyone within 1 m of it. |
+| Decay | Works on every enemy. A boss loses a fifth of what others lose. |
+| Disarming Hex | Works on every enemy, and on everyone within 1 m of it. |
+| Knockdown | Works on every enemy, and stuns everyone within 2.5 m of it. Bosses still can't be stunned. |
+| Radiant Regeneration | Works in every fight. Every enemy you hit gives you 1 health a second for 3 s. |
+| Silence Wave | Silences every enemy. |
+| Spirit Snatch | Works on every enemy. New drawback: -5% bullet resist. |
+| Cursed Relic | Works on every enemy. You no longer deal less damage. |
+| Focus Lens | Works on every enemy. |
+| Mystic Reverb | Works on every enemy, within 25 m instead of 16. The chosen ability gets 15% lifesteal instead of 22%. |
+| Spirit Burn | Full damage on every enemy. |
+
+### Enemies and abilities
+
+- **Your items react when you hit the Tank or the Walker boss**, from any distance. Before, a boss took the damage, but most items did nothing to it. (0.3.9.4)
+- **Two healer troopers in every wave**, the ones with the flag. (0.3.9.5)
+- **Healer troopers do spirit damage, and melee troopers do melee damage.** (0.3.9.5)
+- **Healer troopers heal other troopers.** Each healer takes the most hurt trooper within 15 m that nobody else heals. That one gets back 5% of its full health every second until 10:00, and 20% from then on. A green beam shows which one it is. They don't heal Giants, Sentry Busters or bosses. A healer that is stunned or silenced can't heal. So shoot the healers first. (0.3.9.8)
+- **Sentry Busters blow up at once.** Before, you had 2 seconds. The blast reaches 1.5 times as far, 19.8 m, and also does 150,000 damage to the troopers of both sides. (0.3.9.6)
+- **Trophy Collector and Glass Cannon show tenths of a stack**, above your souls. (0.3.9.7)
+- **Lash's Death Slam takes every minion in sight.** Before, it took six. Fixed: thrown minions disappeared into the ground and came back up as if nothing had happened. Now they are stunned in the air, get the full damage and the slow when they land, and the stun of its third level. (0.3.9.9)
+- Fixed: three things did nothing when you used them on minions. These are Headhunter's extra speed after a headshot, the barrier of Paradox's Paradoxical Swap, and the resists of Billy's Chain Gang. (0.3.9.4)
+
 ## 0.3.8 to 0.3.9.3 (27 December 2026)
 
 - **There is no soul limit any more.** (0.3.8)
