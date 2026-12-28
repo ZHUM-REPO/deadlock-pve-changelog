@@ -2,7 +2,13 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
-## 0.4 (28 December 2026)
+## 0.4.1 (28 December 2026)
+
+- **Fewer enemies between 5:00 and 10:00:** a wave comes every 10 seconds then. Before, it was every 5. Each of these waves pays more souls, so together they pay the same as before.
+- **Your Guardian and your Walker have 1.5 times as much health:** 16,500 and 18,000.
+- **Witchmail works on minions.** Every 75 spirit damage they do to you makes a random ability ready 4 seconds sooner, at most once a second.
+
+## 0.4: The Item Update (28 December 2026)
 
 Everything from 0.3.9.4 to 0.3.9.9 in one version. The number at the end says which version brought a change.
 
