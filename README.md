@@ -2,6 +2,80 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.5: The Full Item Rework Update (30 December 2026)
+
+**Minions count as heroes for what your abilities give you.** Many abilities give something only when they hit or kill a hero: healing, stamina, a buff, a shorter cooldown, a stack for the rest of the match. This mode has no enemy heroes, so you never got any of it. Now a minion counts.
+
+### What you get for hitting a minion
+
+| Hero | Ability | For a minion you now get |
+|---|---|---|
+| Abrams | Shoulder Charge | More weapon damage for 6 seconds (last upgrade) |
+| Apollo | Disengaging Sigil | The stamina of its second upgrade |
+| Apollo | Flawless Advance | A perfect stab heals you (first upgrade) |
+| Bebop | Exploding Uppercut | The better gun for 9 seconds, Grapple Arm is ready again, and 18% of your missing health back |
+| Billy | Rising Ram | 15% more health for 20 seconds (last upgrade) |
+| Billy | Chain Gang | 1.3 seconds of Unstoppable for each minion you pull in, for up to 6 of them |
+| Calico | Leaping Slash | Its healing, and 60% of the cooldown back (last upgrade) |
+| Celeste | Radiant Daggers | A stack for each explosion that hits, for 30 seconds |
+| Deadman Danny | Chimera Mk1 | No stun for landing, its healing, no damage to yourself, and half the cooldown |
+| Infernus | Concussive Combustion | Its lifesteal in full |
+| The Doorman | Hotel Guest | With the last upgrade you are Unstoppable while your guest is in the hotel, and the cooldown is 15 seconds, because a minion never checks out in time |
+| Paige | Bookwyrm | The burning trail burns minions. It only burned heroes |
+| Pocket | Barrage | A stack of more damage for each projectile that hits, for 15 seconds |
+| Silver | Boot Kick | 2 stamina back |
+| Silver | Lycan Curse | Your damage to minions fills the bloodlust. Before, you never became the wolf in this mode |
+| Victor | Pain Battery | 15% of your missing health back (last upgrade) |
+| Viscous | Puddle Punch | Its lifesteal in full. It was a quarter |
+| Yamato | Crimson Slash | Its healing |
+
+### What you get for killing a minion
+
+| Hero | Ability | For a minion you now get |
+|---|---|---|
+| Drifter | Bloodscent | More damage to a minion with no other one within 20 m, your extra speed near it, and when it dies 24% of your missing health and 2 stamina |
+| Shiv | Killing Blow | A second Killing Blow within 12 seconds |
+| Silver | Lycan Curse | Your time as the wolf starts again, and the wolf's abilities are ready (last upgrade) |
+| Vindicta | Flight | Your time in the air starts again (last upgrade) |
+| Yamato | Shadow Transformation | 2 seconds more, and 15% of your health back |
+
+### What stays for the whole match
+
+| Hero | Ability | With minions |
+|---|---|---|
+| Bebop | Sticky Bomb | Every minion the bomb hits is a hit for good. One that you kill within 10 seconds of the bomb counts double |
+| Calico | Leaping Slash | 200 souls for every minion that dies within 3 seconds of the slash (second upgrade) |
+| Drifter | Bloodscent | A tenth of a stack for every minion that dies within 20 m of you. A stack is 3% weapon damage. There is no limit |
+| Graves | Borrowed Decree | From 15:00 a Ghoul blows up when it reaches a minion. Each minion within 6.5 m loses 10% of its full health. Bosses take nothing from it |
+| Grey Talon | Guided Owl | 8 Spirit Power for every minion the owl kills |
+| Mina | Nox Nostra | Every burst of Love Bites on a minion is 2 bats more, up to 500 more. The game stops at 50 |
+| Mo & Krill | Combo | Minions within 1.5 m of the one you hold are pulled to it and take every hit of the Combo. A Combo that kills gives its health once: 50, and 2 more for each of your boons |
+| Nurse Harrow | Leech Therapy | Every leech that has fed on a minion is a stack, up to 25. The game stops at 10, or 18 with the last upgrade |
+| Vindicta | Assassinate | The shot goes through every minion in its line. 250 souls for every minion it kills, and one stack for a shot that kills |
+
+### Enhanced or corrupted, never both
+
+- **The Broker does not corrupt an enhanced item.** His window and the chat say which of your items he refuses for that.
+- **A corrupted item cannot be enhanced.** In the item choice it is red, and a click says why. If you chose a smaller item before and the corrupted one is built from it, the corrupted one stays as it is.
+- The lowest cooldown of 0.4.2 stays for an item that is both anyway.
+
+### Cooldowns after a pause
+
+- **The server counts cooldowns right after a pause.** The game counts cooldowns in a clock that stands still while the game is paused. The server used a clock that runs on. So after the first pause of a match, and the item choice at 0:30 is one, three things were wrong, by all the seconds the match had been paused so far:
+  - A cooldown the server starts was that much too long. These are Burst Fire, Recharging Rush, Stalker, Spirit Snatch, Radiant Regeneration, Witchmail, Headshot Booster and the other items whose cooldown this server handles.
+  - The server saw an item as ready that much too early, so such an item could work again before its cooldown was over.
+  - The lowest cooldown of 0.4.2 did not count at all, so an item that was enhanced and corrupted still had no cooldown.
+- All of them use the game's clock now. The same goes for the stamina and the timed bonuses that abilities give in this update.
+
+### Every item with every other item
+
+All 154 items were tried in pairs with bots on troopers: 11,714 pairs. No pair caused an error, and no pair changed what another item does to a minion. 146 pairs first looked wrong and were tried again alone. What they turned out to be:
+- 77 pairs with Hollow Point or Frenzy: their signs depend on health, so they do not show in every try, with any partner.
+- 66 pairs in which the bot held the key of Healing Rite, Divine Barrier, Guardian Ward, Rescue Beam, Scourge, Colossus or Ethereal Shift and did not shoot meanwhile, so the other item's bullets never came.
+- 3 pairs with Torment Pulse: the game does not count an item's damage for Spirit Burn, Healbane and Escalating Exposure, on heroes or on minions.
+
+68 of the 154 items only change numbers (more ammo, more health) and show no sign of their own. For them the test only shows that nothing breaks.
+
 ## 0.4.2 (30 December 2026)
 
 - **Everybody gets the windows of the item choice and the Broker.** A window was sent once, and a game that stuttered in that moment never showed it. Now it is sent again until you click in it. After 12 seconds without a click you can also answer in the shop or in the chat. A player who comes while the others choose is asked too. If your game cannot show windows at all, the chat says why and what to do.
