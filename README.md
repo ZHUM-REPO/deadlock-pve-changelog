@@ -2,6 +2,15 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.6: The Performance Update (30 December 2026)
+
+What costs frames is every minion in view. Measured in the game on the test PC, always from the same spot: an empty lane ran at 141 frames a second, 100 normal troopers at 85, 100 Rift Troopers at 78, and a fight with 162 troopers and 18 Giants at 47. A lower model detail, no shadows, a smaller size and a greater distance changed nothing.
+
+- **One Giant every two minutes.** Always one, for the whole match. Before, there was one more each time, up to one for every player, so five players got 5 new Giants every two minutes. Its health doubles each time as before, from 1,800 up to 57,600, and it is never more than your group took from enemies in 60 seconds. With five players that is at most 57,600 health of Giants every two minutes. Before, it was up to 157,500.
+- **The Giant always comes.** The limit of the waves keeps a place for it. If the game still does not keep a new Giant because the lane is full, the wave trooper that is farthest from every player gives up its place, and the Giant is made again.
+- **Lighter Rift Troopers.** From 10:00 every trooper is a Rift Trooper. The game's own one carries a cloud of sparks, and that made it about a fifth heavier to draw than a normal trooper. The new one has no sparks. It has the same size, the same health and the same damage, a black body, and the yellow candle of a normal trooper. `dw_mvm_set rift_light 0` brings the game's own one back.
+- **Fewer body updates while many minions are alive.** A minion's body is updated every 4 ticks. With more than 60 enemy minions alive it is every 8 ticks, and with more than 120 every 16. In the fight above that made a frame 5% shorter, and the server has less to do. Minions move a little less smoothly then.
+
 ## 0.5.1 (30 December 2026)
 
 - **Healbane stacks by who hits, not by how often.** One attacker is one stack, however often it hits.
