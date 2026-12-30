@@ -2,6 +2,21 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.7: The Scaling Update (30 December 2026)
+
+ZZ's answers after the match of 29 December. Spirit resist, the healers' regen and minion health stay as they were.
+
+- **Bullets do more against what the enemies wear.** After all of their items, 75% of a bullet is left from 10:00, 50% from 20:00 and 25% from 25:00, the same on an enemy above and below half health. Before, it was 50%, 25% and 10%, and half of that below half health. In numbers: Bullet Resilience takes 25% (before: 50%, and 75% below half health), Plated Armor deflects a third of the bullets from 20:00 and 52% from 25:00 (before: 50% and 70%), and Lil Helpers still take 30% from 25:00. Metal Skin is unchanged, and Armor Piercer still goes through it, through Bullet Resilience and through Plated Armor.
+- **The fire-rate slow is 20%.** From 15:00, shooting an enemy slows your fire rate by 20% instead of 50%. Measured with a bot: the time between two shots gets 20% longer, which is 17% fewer shots. With the 50% it was 52% longer, a third fewer shots.
+- **From 20:00, at most 50 enemy troopers are alive, and the next 25 come when 25 are left.** No clock sends the waves after 20:00 any more, and there are no double waves after 20:00. Until now a wave came every 30 seconds, and up to 150 troopers could be alive. Troopers that are still alive at 20:00 count too: nothing comes until 25 are left. Before 20:00 nothing changes.
+- **After 20:00 the waves' souls follow the clock, not the number of waves.** A wave brings the souls of the seconds since the wave before it: 950 for each player near it after 20 seconds, 475 after 10. Kill fast and more waves come that are worth less each; kill slowly and fewer come that are worth more. In a minute it is the same. A wave that comes later than 100 seconds after the last one brings the souls of 100 seconds.
+- **Minion damage grows every minute**, with no jumps: x1.5 at 5:00, x2 at 10:00, x2.6 at 20:00 and x3.1 in the last minute. Before, it was x1 until 10:00, x2 from 10:00 and x3.2 from 20:00. Giants are unchanged.
+- **Of every seven troopers of a wave, two are healing troopers, three gun troopers and two melee troopers.** Healing troopers do spirit damage, melee troopers melee damage and gun troopers gun damage, as since 0.4; what changes is how many there are. The 25 troopers that come after 20:00 are 7 healing, 11 gun and 7 melee troopers. Before, a wave at 20:00 had 2, 16 and 7, and there were no melee troopers at all before 5:00.
+- **The regen stays what it was.** Two healing troopers of each wave heal, 5% of a minion's health a second until 10:00 and 20% after it. The other healing troopers only shoot. `dw_mvm_set heal_all 1` lets every healing trooper heal.
+- **Souls: 50,000 at 25:00 for each player, with 1 to 6 players.** Every player near a kill gets 38% of what it is worth, however many players there are. Before, as in the game: 100% alone, 54% with two players near, 36% with three, 25% with four or more. The 38% comes from the match of 29 December, in which five players killed about nine tenths of what came: it gives about 17,000 souls at 10:00, 34,000 at 20:00 and 50,000 at 25:00. A team that kills less gets less.
+- **A Giant pays three waves' worth:** 376 souls for each player near it until 20:00 and 684 after it. Before, it paid one wave's worth, and up to five Giants came.
+- New for `dw_mvm_set`: `bullet_resilience`, `plated`, `plated_25`, `fire_slow`, `damage_grow`, `damage_grow_10`, `kind_healing`, `kind_gun`, `kind_melee`, `heal_all`, `wave_20_left`, `wave_20_size`, `giant_souls`, `soul_share` and `soul_share_1` to `soul_share_6`.
+
 ## 0.6.1 (30 December 2026)
 
 - **A server crash at a win is fixed.** The Walker boss leaves two invisible triggers of the game at the place where it comes onto the map, and they stay there while it walks down the lane. When a match was won at 30:00 with the Walker boss still alive, the mode took the boss off the map. If a player stood within about 55 m of that place at that moment, the server crashed. Now the triggers go away together with the boss. The mistake was as old as the Walker boss; it did not come with 0.6.
