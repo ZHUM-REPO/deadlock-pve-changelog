@@ -2,6 +2,47 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.4.2 (30 December 2026)
+
+- **Everybody gets the windows of the item choice and the Broker.** A window was sent once, and a game that stuttered in that moment never showed it. Now it is sent again until you click in it. After 12 seconds without a click you can also answer in the shop or in the chat. A player who comes while the others choose is asked too. If your game cannot show windows at all, the chat says why and what to do.
+- **No cooldown below zero any more.** An item that is enhanced and corrupted got both bonuses, so Refresher came to -70 to -94 seconds. Such an item now has a lowest cooldown: half of the shorter one of its two versions. For Refresher that is 45 seconds, because it is 90 when it is enhanced. The table below has them all.
+- **Armor Piercer goes through Metal Skin.** A bullet that pierces (60% of them) hurts an enemy in Metal Skin. It also ignores the enemies' Bullet Resilience, and Plated Armor does not deflect it.
+- **The Walker boss destroys your buildings.** It takes them one after the other: your Guardian, your Walker, the two Shrine Guardians of the Blue lane, both Shrines and then the Archmother. Each one falls after 30 seconds, the Archmother after 60. Before, it ran past everything while players were near it.
+- **Healbane heals 10 health for a kill,** not 170 and 3 more for each boon. The enhanced one heals 17.
+- **The Hidden King's Healbane cuts your healing and lifesteal by 50% at most.** It was 60% for each hit, so three hits left 6% of your healing.
+- **The shop itself says what an item does here.** Point at an item, and its own box shows this server's text and numbers, with the cooldown and every detail the game shows. Before, the box had the game's old text, and only the window beside the shop had the right one. It needs this server's small file, and the file is a new one: DCMM brings it when you join and asks you once. Without the file you still get the window.
+- **Three more things work in full on minions.** All 155 items were tried again, this time also with minions hitting you.
+  - **Recharging Rush:** 200 bullet damage to any enemies within 3.5 seconds gives each of your abilities with charges one charge back. On minions it did nothing.
+  - **Berserker:** what troopers and Giants do to you counts in full for its stacks. It was half.
+  - **Barriers:** a barrier holds as much of a trooper's damage as its number says. It was half. This counts for every item and every ability that gives a barrier.
+- **Witchmail's text** no longer says 7% shorter cooldowns. The game never gave that.
+
+Lowest cooldowns of items that are enhanced and corrupted. Items that are not here stay above their lowest one by themselves.
+
+| Item | Both bonuses together | Now at least |
+|---|---|---|
+| Refresher | -70 to -94 s | 45 s |
+| Majestic Leap | -20 to -25 s | 5 s |
+| Indomitable | -10 to -15 s | 10 s |
+| Phantom Strike | -8 to -11 s | 6 s |
+| Capacitor | -7 to -9 s | 4 s |
+| Unstoppable | -5 to -10 s | 12.5 s |
+| Vortex Web | -2 to -5 s | 10 s |
+| Lifestrike | 0 s | 0.5 s |
+| Vampiric Burst | 0 to -1.5 s | 5 s |
+| Veil Walker | 1 s | 3 s |
+| Arctic Blast | 2 s | 6 s |
+| Headhunter | 2 s | 2.5 s |
+| Spellbreaker | 2 s | 2.5 s |
+| Dispel Magic | 4 s | 13.5 s |
+| Counterspell | 5 s | 6.5 s |
+| Cursed Relic | 5 s | 12.5 s |
+| Echo Shard | 5 s | 7.5 s and a quarter of the cooldown of its ability |
+| Shadow Weave | 5 s | 10 s |
+| Decay | 7 s | 8.5 s |
+| Divine Barrier | 7 s | 14 s |
+| Diviner's Kevlar | 11 s | 12.5 s |
+
 ## 0.4.1 (28 December 2026)
 
 - **Fewer enemies between 5:00 and 10:00:** a wave comes every 10 seconds then. Before, it was every 5. Each of these waves pays more souls, so together they pay the same as before.
