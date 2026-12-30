@@ -2,6 +2,10 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.6.1 (30 December 2026)
+
+- **A server crash at a win is fixed.** The Walker boss leaves two invisible triggers of the game at the place where it comes onto the map, and they stay there while it walks down the lane. When a match was won at 30:00 with the Walker boss still alive, the mode took the boss off the map. If a player stood within about 55 m of that place at that moment, the server crashed. Now the triggers go away together with the boss. The mistake was as old as the Walker boss; it did not come with 0.6.
+
 ## 0.6: The Performance Update (30 December 2026)
 
 What costs frames is every minion in view. Measured in the game on the test PC, always from the same spot: an empty lane ran at 141 frames a second, 100 normal troopers at 85, 100 Rift Troopers at 78, and a fight with 162 troopers and 18 Giants at 47. A lower model detail, no shadows, a smaller size and a greater distance changed nothing.
