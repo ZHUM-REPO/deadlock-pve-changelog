@@ -61,7 +61,7 @@ A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmoth
 
 ### Cooldowns after a pause
 
-- **The server counts cooldowns right after a pause.** The game counts cooldowns in a clock that stands still while the game is paused. The server used a clock that runs on. So after the first pause of a match, and the item choice at 0:30 is one, three things were wrong, by all the seconds the match had been paused so far:
+- **The server counts cooldowns right after a pause.** The game counts cooldowns in a clock that stands still while the game is paused. The server used a clock that runs on. So after the first pause of a match, and the item choice at 0:10 is one, three things were wrong, by all the seconds the match had been paused so far:
   - A cooldown the server starts was that much too long. These are Burst Fire, Recharging Rush, Stalker, Spirit Snatch, Radiant Regeneration, Witchmail, Headshot Booster and the other items whose cooldown this server handles.
   - The server saw an item as ready that much too early, so such an item could work again before its cooldown was over.
   - The lowest cooldown of 0.4.2 did not count at all, so an item that was enhanced and corrupted still had no cooldown.
