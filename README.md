@@ -2,6 +2,22 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.5.1 (30 December 2026)
+
+- **Healbane stacks by who hits, not by how often.** One attacker is one stack, however often it hits.
+  - **The Hidden King's Healbane on you:** each of his units that hits you cuts your healing and your lifesteal by 2.5%. Twenty of them cut it by 50%, and that is the most. A unit that has not hit you for 8 seconds no longer counts. Before, the first hit of a single minion cut it by 50%.
+  - **The Healbane you buy:** each player who hits the same minion is one stack. The stacks add up the way Deadlock itself adds up Healbane: each further player takes 35% of what is still left below the game's limit of 80%. Before, they were multiplied without a limit.
+
+    | Players with Healbane on the same minion | What its healers give it is cut by |
+    |---|---|
+    | 1 | 35% |
+    | 2 | 54.7% |
+    | 3 | 65.8% |
+    | 4 | 72% |
+    | 5 | 75.5% |
+    | 6 | 77.5% |
+- **Yamato's Shadow Transformation does not last longer for a kill.** A minion she kills in it still gives her 15% of her health back. The 2 seconds more of 0.5 are gone.
+
 ## 0.5: The Full Item Rework Update (30 December 2026)
 
 **Minions count as heroes for what your abilities give you.** Many abilities give something only when they hit or kill a hero: healing, stamina, a buff, a shorter cooldown, a stack for the rest of the match. This mode has no enemy heroes, so you never got any of it. Now a minion counts.
