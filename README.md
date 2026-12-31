@@ -2,6 +2,19 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.7.3 (1 January 2027)
+
+The shop works after a pause, and also while others still choose.
+
+- **"No Nearby Shop" at every shop is repaired.** It came when a player changed his hero while the game was paused, for example while somebody else still chose an item. Deadlock gives a changed hero a new body, and in a pause it does not finish it. The hero ran and shot as always, but no shop and no base noticed him any more, so he could buy nothing until he died once. Now the mode builds that body again as soon as the game goes on. Items, souls, health and place stay.
+- **You can buy while the game is paused for the item choice or the Broker: with a right-click.** Until now one player who did not choose kept everybody else from buying, for up to 90 seconds at the item choice and 60 seconds at the Broker. The game is really paused in that time, and Deadlock refuses every purchase in a pause without a message. Now a right-click on an item in the shop buys it at once, for the usual price and with the usual rules: at a shop, in the base, or while you are dead. The chat tells you so when you are done with your choice and when you open the shop.
+- The left-click still does nothing in a pause, because Deadlock on your PC stops it before the server hears of it. After the pause it works as always.
+- While you still choose without the window, a right-click is your choice, as before. It buys from the moment your choice is set.
+- An item that needs one of your abilities, like Mystic Expansion, cannot be bought in a pause. It stays in your quick-buy bar. A whole build that you put into the bar at once is not bought either. After a change of hero in the pause you can shop again when the game goes on.
+- **The Broker does not wait for a player who owns nothing he can corrupt.** Until now that player had to click LEAVE, or everybody waited for a minute.
+- **The fire-rate slow no longer switches itself off.** From 15:00 shooting an enemy slows your gun. When it met a hero in the moment he died, it was off for everybody until the next match.
+- The server's log says what the shop looks like for a player who opens it, and why a purchase did nothing.
+
 ## 0.7.2 (31 December 2026)
 
 Help for one or two players, a souls fix, and new numbers for the Sentry Buster, Vindicta and Shiv.
