@@ -2,6 +2,20 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.7.1 (31 December 2026)
+
+Fixes after the match with 0.7.
+
+- **One choice enhances one item.** Until now a chosen item was enhanced together with every item built from it: with Spirit Lifesteal chosen, Infuser and Leech were both enhanced. Now a choice is on one item you own: the chosen item itself, or the first item you build from it. Buy Infuser first and Infuser is enhanced; a Leech you buy later stays normal, and the chat says why. When you sell the enhanced item, the choice moves to the other one. To enhance both, choose the second item itself at the next item choice.
+- **Without the window you can choose an item you already own.** The shop's quick-buy bar does not take an item you own, so the chat now lists the items you own with numbers. Type an item's number to choose it, the same number again to take it back, and 0 to set your choice at once. For an item you do not own yet, the right-click in the shop works as before. With one choice, the item you right-clicked last is the choice.
+- **A Hide button in the item-choice window**, at the top right, next to the counter. It closes the window for you, and you choose with the right-click in the shop or with a number in chat. What you chose in the window so far stays. Type `menu` in chat to get the window back.
+- **The Walker boss can be stunned.** It no longer carries Unstoppable and no longer refuses stuns. While it is stunned it does not walk, attack or hurt a building. The Tank stays Unstoppable.
+- **The Walker boss does 1.5 times less damage**, to players and to buildings. Under its beam a building now lasts 45 seconds instead of 30, and each phase of the Archmother's Patron 90 seconds instead of 60.
+- **The Walker boss fights the players in its ring first.** While it sees a living player inside its range ring (24 m), it stands still, attacks only players and leaves the building alone. With nobody in the ring it walks on to the next building and attacks only that. A player who steps behind a corner still holds it for 3 seconds.
+- **The Patron's second phase has to be fought.** When the Walker boss's beam used up the first phase of the Archmother's Patron, the match was lost in that moment, without the second phase. The game does not let the first phase die: it holds the Patron at 1 health and lets it fall into its second phase. The beam went past that and killed the Patron outright. Now the beam leaves the first phase at 1 health, the Patron falls for about 14 seconds and comes back with its 12,000 health, and the match is lost only when that second phase is gone. The beam needs its full time for the second phase too. The chat says when the first phase is over and when the second begins, and `mvm_status` shows the phase.
+- A boss's sight is no longer blocked by the map's invisible boxes around some buildings.
+- New numbers for `mvm_set`: `walker_damage` (0.667), `walker_ring` (24 metres; 0 is the behaviour until 0.7) and `walker_stuns` (1; 0 is as until 0.7).
+
 ## 0.7: The Scaling Update (30 December 2026)
 
 ZZ's answers after the match of 29 December. Spirit resist, the healers' regen and minion health stay as they were.
