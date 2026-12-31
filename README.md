@@ -2,6 +2,21 @@
 
 A fan-made PvE mode for Valve's Deadlock, by ZZ. The players defend the Archmother's base on the Blue lane for 30 minutes. The newest version is at the top.
 
+## 0.7.2 (31 December 2026)
+
+Help for one or two players, a souls fix, and new numbers for the Sentry Buster, Vindicta and Shiv.
+
+- **A death costs at most 10 seconds in a team of one or two.** Until now it was up to 30 seconds late in a match, not 20: the game adds 10 seconds to a death that no enemy hero had a part in, and in this mode that is every death. For one or two players those 10 seconds are gone as well. With three or more players a death costs what it did before. The team is counted while you play: when a third player joins, the longer time counts from then on, and when one leaves, the short one again.
+- **Alone, your Guardian and your Walker have 1.5 times their health**: the Guardian 24,750 instead of 16,500 and the Walker 27,000 instead of 18,000. When a second player joins, they go back to their usual health and keep the share of it that they had.
+- **Alone, troopers and Giants do half their damage**, to you and to your buildings. The Tank, the Walker boss and Sentry Busters are unchanged.
+- **Changing your hero gives no souls any more.** With every `mvm_hero` the game paid the 600 souls of the start again: 1,200 after one change, 1,800 after two. Now they are paid once, and the new hero has the souls the old one had. It is the fix that Eternus Bots uses.
+- **A Sentry Buster waits one second before it blows up, and its blast reaches twice as far.** It runs to its player, stops, grows and flashes red for one second with a warning sound, and then blows up where it stands. The blast reaches 39.6 m instead of 19.8 m, for players and for the troopers of both sides. Until now it blew up at once.
+- **Vindicta's Assassinate gives no bonus souls for minions any more, and its stacks stop at 100.** Until now it gave 250 souls for every minion it killed, and the stacks had no limit. A shot that kills still gives one stack.
+- **Shiv's Slice and Dice is weaker.** With its last upgrade every enemy the dash hits takes 0.5 seconds off the cooldown. Until now it was 2 seconds each, so a dash through 5 minions gave the whole cooldown back. Now it takes 20. It does half its damage. And it lowers the spirit resist by 2%, where it was 6%, and 10% with the last upgrade.
+- The texts of Assassinate and Slice and Dice in the game still show the old numbers. They come from the files on each player's PC.
+- When the team is small the chat says which of these rules count, and `mvm_status` shows them.
+- New numbers for `mvm_set`: `respawn` (20), `respawn_small` (10), `respawn_extra` (10), `respawn_extra_small` (0), `small_team` (2), `solo_buildings` (1.5), `solo_minion_damage` (0.5) and `start_souls_again` (0; 1 is as until 0.7.1).
+
 ## 0.7.1 (31 December 2026)
 
 Fixes after the match with 0.7.
